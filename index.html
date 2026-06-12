@@ -1,0 +1,2130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <style>
+        /* Header */
+        #site-header{
+            display: flex;
+            background-color: #73cb16;
+            padding: 2px;
+            padding-left: 20px;
+            padding-right: 20px;
+            justify-content: space-between;
+            margin-left: 80px;
+            margin-right: 80px;
+            border-radius: 50px 15px 50px 15px;
+            color: white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        /* Navigation */
+        #main-nav{
+            display: flex;
+            justify-content: space-between;
+            padding: 5px;
+            padding-left: 80px;
+            padding-right: 80px;
+        }
+
+        #brand-name{
+            font-family: 'Raleway', sans-serif;
+            color: #73cb16;
+            font-size: 22px;
+        }
+
+        #primary-nav{
+            margin-top: 45px;
+            display: flex;
+            justify-content: space-evenly;
+            width: 400px;
+        }
+
+        #primary-nav a{
+            font-size: 18px;
+            text-decoration: none;
+            color: grey;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        #primary-nav select{
+            font-size: 18px;
+            border: none;
+            margin-top: -5px;
+            color: grey;
+            height: 30px;
+            width: 65px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        #primary-nav select:hover{
+            color: #73cb16;
+        }
+
+        #primary-nav a:hover{
+            color: #73cb16;
+        }
+
+        #utility-nav{
+            margin-top: 45px;
+            display: flex;
+            justify-content: space-evenly;
+            width: 150px;
+        }
+
+        #utility-nav a{
+            font-size: 18px;
+            text-decoration: none;
+            color: #73cb16;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        /* Hero */
+        #hero{
+            display: flex;
+            background-image: url('https://demo.htmlcodex.com/2824/Fruitables/img/hero-img.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            height: 600px;
+            justify-content: space-between;
+        }
+
+        #hero-text{
+            width: 700px;
+            padding-top: 10px;
+        }
+
+        #hero-text h6{
+            font-size: 25px;
+            color: #f39d1c;
+            padding-left: 80px;
+            padding-top: 60px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        #hero-text p{
+            font-size: 60px;
+            font-weight: bold;
+            color: #73cb16;
+            padding-left: 80px;
+            font-family: 'Raleway', sans-serif;
+            margin-top: -30px;
+        }
+
+        #hero-controls{
+            padding-left: 80px;
+            margin-top: 20px;
+        }
+
+        #search-field,
+        #search-submit{
+            height: 60px;
+            border: none;
+            font-size: 17px;
+            border: 1px solid #f39d1c;
+        }
+
+        #search-field{
+            width: 400px;
+            padding-left: 30px;
+            border-radius: 30px 0 0 30px;
+        }
+
+        #search-submit{
+            background-color: #73cb16;
+            color: white;
+            width: 150px;
+            border-radius: 30px;
+            margin-left: -35px;
+        }
+
+        #hero-image{
+            background-image: url('https://demo.htmlcodex.com/2824/Fruitables/img/hero-img-1.png');
+            background-size: cover;
+            background-color: #f39d1c;
+            background-repeat: no-repeat;
+            height: 350px;
+            width: 550px;
+            align-items: center;
+            margin-right: 80px;
+            margin-top: 100px;
+            border-radius: 30px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        #hero-badge{
+            font-size: 30px;
+            width: 150px;
+            height: 65px;
+            justify-content: center;
+            color: white;
+            align-items: center;
+            display: flex;
+            font-family: 'Raleway', sans-serif;
+            background-color: #f39d1c;
+            font-weight: bold;
+            opacity: 0.8;
+            border-radius: 8px;
+        }
+
+        .hero-nav{
+            width: 50px;
+            height: 50px;
+            background-color: #73cb16;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            border: 1px solid #f39d1c;
+            opacity: 0.6;
+            margin: 25px;
+        }
+
+        .hero-nav:hover{
+            opacity: 1;
+        }
+
+        #feature-cards{
+            display: flex;
+            justify-content: space-evenly;
+            padding: 20px;
+            margin-top: 90px;
+            flex-wrap: wrap;
+        }
+
+        .feature-card{
+            margin-top: 20px;
+            width: 350px;
+            height: 320px;
+            background-color: rgb(239, 239, 239);
+            color: white;
+            font-size: 60px;
+            border-radius: 10px;
+        }
+
+        .card-icon{
+            margin-top: 30px;
+            margin-left: 95px;
+            width: 150px;
+            height: 150px;
+            background-color: #f39d1c;
+            color: white;
+            text-align: center;
+            font-size: 60px;
+            border-radius: 50%;
+        }
+
+        .card-icon i{
+            margin-top: 40px;
+        }
+
+        .card-triangle{
+            color: #f39d1c;
+            display: block;
+            margin-left: 133px;
+            margin-top: -30px;
+        }
+
+        .feature-card h5{
+            margin-top: 10px;
+            color: rgb(0, 0, 0);
+            font-size: 23px;
+            text-align: center;
+            font-family: 'Raleway', sans-serif;
+        }
+
+        .feature-card h6{
+            margin-top: -20px;
+            color: grey;
+            font-size: 20px;
+            text-align: center;
+            font-weight: lighter;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        /* Category navigation */
+        #category-nav{
+            height: 100px;
+            margin-top: 90px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        #category-heading,#section-heading-vegetables{
+            font-size: 45px;
+            padding-left: 80px;
+            font-family: 'Raleway', sans-serif;
+            font-weight: bold;
+            color: rgb(72, 72, 72);
+        }
+
+        #category-buttons{
+            display: flex;
+            justify-content: space-evenly;
+            width: 750px;
+            height: 42px;
+            padding-right: 80px;
+            margin-top: 50px;
+        }
+
+        #category-buttons button{
+            width: 130px;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+        }
+
+        #category-buttons button:hover{
+            background-color: #f39d1c;
+            color: white;
+        }
+
+        /* Products grid */
+        #products{
+            display: flex;
+            justify-content: space-evenly;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+
+        .product{
+            width: 320px;
+            height: 480px;
+            background-color: rgb(255, 255, 255);
+            border-radius: 10px;
+            border: 1px solid #f39d1c;
+            margin-top: 35px;
+            transition: all 0.3s;
+        }
+
+        .product:hover{
+            box-shadow: 1px 1px 40px 1px rgb(141, 141, 141);
+        }
+
+        .product-media img{
+            width: 322px;
+            height: 250px;
+            border-radius: 10px 10px 0 0;
+            margin-left: -1px;
+        }
+
+        .product-tag{
+            position: absolute;
+            background-color: #f39d1c;
+            color: white;
+            font-size: 14px;
+            padding: 7px 20px;
+            border-radius: 10px;
+            margin-top: -240px;
+            margin-left: 10px;
+            font-family: 'Raleway', sans-serif;
+        }
+
+        .product-desc{
+            text-align: center;
+            font-family: 'raleway', sans-serif;
+            font-weight: lighter;
+        }
+
+        .product-title{
+            font-size: 30px;
+            color: rgb(72, 72, 72);
+            margin-top: 20px;
+            margin-bottom: 0;
+        }
+
+        .product-details{
+            font-size: 18px;
+            color: grey;
+            margin-top: 10px;
+            padding: 0 20px;
+        }
+
+        .product-footer{
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+            align-items: center;
+        }
+
+        .product-footer h5{
+            color: rgb(0, 0, 0);
+            font-size: 20px;
+            font-family: 'Raleway', sans-serif;
+            font-weight: lighter;
+        }
+
+        .product-footer button{
+            color: #73cb16;
+            background-color: white;
+            border: 1px solid #f39d1c;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 16px;
+            transition: all 0.4s;
+        }
+
+        .product-footer button:hover{
+            color: white;
+            background-color: #f39d1c;
+        }
+
+        /* Promo cards */
+        #promo-cards{
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            border-radius: 20px;
+        }
+
+        #promo-apple,
+        #promo-strawberry,
+        #promo-broccoli{
+            position: absolute;
+            width: 250px;
+            margin-left: 80px;
+            height: 120px;
+            margin-top: -60px;
+            border-radius: 10px;
+        }
+
+        #promo-apple{
+            background-color: #73cb16;
+        }
+
+        #promo-apple h6,
+        #promo-strawberry h6,
+        #promo-broccoli h6{
+            font-family: 'Raleway', sans-serif;
+            font-size: 20px;
+            margin-top: 15px;
+        }
+
+        #promo-apple p{
+            margin-top: -30px;
+            font-size: 30px;
+            font-family: 'Raleway', sans-serif;
+            color: rgb(59, 59, 59);
+        }
+
+        #promo-apple-style{
+            background-color: #f39d1c;
+            height: 130px;
+            width: 400px;
+            margin-top: 20px;
+            border-radius: 0 0 20px 20px;
+        }
+
+        .promo-apple-container{
+            text-align: center;
+            border: 1px solid #f39d1c;
+            border-radius: 20px;
+        }
+
+        .promo-apple-img img{
+            width: 340px;
+            height: 380px;
+            object-fit: cover;
+        }
+
+        #promo-strawberry{
+            background-color: white;
+        }
+
+        #promo-strawberry p{
+            margin-top: -30px;
+            font-size: 25px;
+            font-family: 'Raleway', sans-serif;
+            color: rgb(59, 59, 59);
+        }
+
+        #promo-strawberry-style{
+            background-color: rgb(76, 75, 75);
+            height: 130px;
+            width: 400px;
+            border-radius: 0 0 20px 20px;
+        }
+
+        .promo-strawberry-img img{
+            width: 340px;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .promo-strawberry-container{
+            text-align: center;
+            border: 1px solid rgb(76, 75, 75);
+            border-radius: 20px;
+        }
+
+        #promo-broccoli{
+            background-color: #f39d1c;
+        }
+
+        #promo-broccoli p{
+            margin-top: -30px;
+            font-size: 30px;
+            font-family: 'Raleway', sans-serif;
+            color: rgb(59, 59, 59);
+        }
+
+        #promo-broccoli-style{
+            background-color: #73cb16;
+            height: 130px;
+            width: 400px;
+            margin-top: 20px;
+            border-radius: 0 0 20px 20px;
+        }
+
+        .promo-broccoli-img img{
+            width: 340px;
+            height: 380px;
+            object-fit: cover;
+        }
+
+        .promo-broccoli-container{
+            text-align: center;
+            border: 1px solid #73cb16;
+            border-radius: 20px;
+        }
+
+        /* Scrolling list */
+        #scroll-list{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .scroll-card{
+            width: 350px;
+            height: 500px;
+            border: 1px solid #73cb16;
+            border-radius: 20px;
+            text-align: left;
+        }
+
+        .scroll-card img{
+            width: 348px;
+            border-radius: 20px;
+        }
+
+        .scroll-product-desc{
+            text-align: left;
+            font-family: 'raleway', sans-serif;
+            font-weight: lighter;
+        }
+
+        .scroll-product-desc .product-title{
+            padding-left: 20px;
+        }
+
+        .scroll-product-tag{
+            background-color: #73cb16;
+            position: absolute;
+            font-size: 20px;
+            padding: 4px;
+            color: white;
+            border-radius: 5px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-left: 240px;
+            margin-top: -230px;
+        }
+
+        /* Showcase */
+        #showcase{
+            background-color: #f39d1c;
+            display: flex;
+            margin-top: 100px;
+            height: 500px;
+            padding: 100px;
+            gap: 80px;
+        }
+
+        #showcase-title{
+            color: white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 80px;
+            margin: 0;
+        }
+
+        #showcase-subtitle{
+            color: rgb(32, 32, 32);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-weight: lighter;
+            font-size: 80px;
+            margin: 0;
+        }
+
+        #showcase-desc{
+            color: rgb(32, 32, 32);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-weight: lighter;
+            font-size: 20px;
+        }
+
+        #showcase-left{
+            padding-top: 70px;
+        }
+
+        #buy-button{
+            height: 60px;
+            width: 130px;
+            color: black;
+            border: 1px solid rgb(255, 255, 255);
+            border-radius: 30px;
+            background-color: #f39d1c;
+        }
+
+        #showcase-price{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            background-color: white;
+            color: rgb(63, 63, 63);
+            width: 160px;
+            height: 160px;
+            border-radius: 150px;
+            position: relative;
+            bottom: 600px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        #showcase-price #price-quantity{
+            font-size: 140px;
+            margin-left: 20px;
+            margin-top: 0;
+        }
+
+        #showcase-price #price-value{
+            font-size: 40px;
+            margin-left: -10px;
+        }
+
+        #showcase-price #price-unit{
+            font-size: 30px;
+            margin-top: -160px;
+            margin-left: 90px;
+        }
+
+        /* Bestsellers */
+        #best-section{
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        #best-section h1{
+            font-size: 60px;
+            color: rgb(67, 64, 64);
+            margin-bottom: -3px;
+        }
+
+        #best-section p{
+            color: grey;
+            font-size: 20px;
+            margin-bottom: 80px;
+        }
+
+        /* Best items (flex-only layout: 3-per-row) */
+        #latin-section{
+            margin: 50px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: space-between;
+            align-items: stretch;
+        }
+
+        .best-item{
+            flex: 0 1 calc(33.333% - 20px);
+            box-sizing: border-box;
+            padding: 20px;
+            border-radius: 20px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: rgb(226, 225, 225);
+            min-height: 250px;
+        }
+
+        .best-item img{
+            border: none;
+            border-radius: 50%;
+            width: 160px;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .product-sell{
+            color: rgb(83, 82, 82);
+        }
+
+        .best-item button{
+            border: 1px solid orange;
+            border-radius: 50px;
+            height: 60px;
+            width: 200px;
+            font-size: 20px;
+            color: #81c408;
+            background-color: rgb(226, 225, 225);
+            margin: 20px 0 10px -2px;
+        }
+
+        .best-item button:hover{
+            color: white;
+            background-color: orange;
+            cursor: pointer;
+        }
+
+        .best-item h2:hover{
+            color: #81c408;
+            cursor: pointer;
+        }
+
+        /* Slides */
+        #sos{
+            margin-left: 50px;
+            margin-right: 50px;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .slide img{
+            width: 300px;
+            height: 200px;
+            border: none;
+            border-radius: 20px;
+        }
+
+        .slide{
+            text-align: center;
+            color: rgb(83, 82, 82);
+            margin-right: 10px;
+        }
+
+        .slide button:hover{
+            color: white;
+            background-color: orange;
+            cursor: pointer;
+        }
+
+        .slide h2:hover{
+            color: #81c408;
+            cursor: pointer;
+        }
+
+        .slide button{
+            border: 1px solid orange;
+            border-radius: 50px;
+            height: 60px;
+            width: 200px;
+            font-size: 20px;
+            color: #81c408;
+            background-color: white;
+            margin-top: 10px;
+        }
+
+        /* Stats panel */
+        #stats-panel{
+            margin: 200px 50px 100px 50px;
+            padding: 20px 40px;
+            background-color: rgb(222, 222, 222);
+            border: none;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+        }
+
+        .stat-card{
+            border: none;
+            border-radius: 20px;
+            font-size: 50px;
+            text-align: center;
+            height: 350px;
+            width: 300px;
+            background-color: white;
+            margin: 5px;
+        }
+
+        .stat-card i{
+            margin-top: 50px;
+            color: #f39d1c;
+            font-size: 90px;
+        }
+
+        .stat-card h4{
+            font-family: 'raleway', sans-serif;
+            font-size: 40px;
+            color: #81c408;
+        }
+
+        .stat-card h6{
+            color: rgb(107, 107, 107);
+            margin-top: -40px;
+        }
+
+        /* Testimonials */
+        #testimonial-section{
+            text-align: center;
+            font-family: 'raleway', sans-serif;
+        }
+
+        #testimonial-section h1{
+            font-size: 40px;
+            color: rgb(80, 76, 76);
+        }
+
+        #testimonials{
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            margin: 50px;
+        }
+
+        .testimonial{
+            border: none;
+            border-radius: 10px;
+            min-height: 200px;
+            width: 600px;
+            background-color: rgb(244, 242, 242);
+            font-family: 'raleway', sans-serif;
+            padding: 24px;
+            box-sizing: border-box;
+        }
+
+        .testimonial span,
+        .testimonial p{
+            color: rgb(113, 112, 112);
+            font-family: 'raleway', sans-serif;
+        }
+
+        #testimonial-profile{
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        #testimonial-profile img{
+            border: none;
+            border-radius: 15px;
+            margin: 10px 5px 10px 0px;
+        }
+
+        #testimonial-content{
+            margin: -10px 5px 10px 20px;
+        }
+
+        /* Footer */
+        #footer-top{
+            padding: 24px;
+            background-color: rgba(17, 21, 17, 0.862);
+        }
+
+        #footer-sub{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            font-family: 'ralewat', sans-serif;
+            margin: 50px;
+            margin-bottom: 0px;
+        }
+
+        #footer-sub input{
+            height: 49px;
+            width: 450px;
+            border: none;
+            border-radius: 50px;
+        }
+
+        #footer-sub button{
+            border: none;
+            border-radius: 50px;
+            background-color: #81c408;
+            height: 50px;
+            width: 150px;
+            color: white;
+            margin-left: -100px;
+            cursor: pointer;
+        }
+
+        #footer-sub a{
+            text-decoration: none;
+            color: orange;
+        }
+
+        #footer-sub button:hover{
+            background-color: orange;
+        }
+
+        #footer-sub #footer-subscribe{
+            padding: 30px;
+        }
+
+        #footer-sub #footer-social{
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            padding: 30px;
+        }
+
+        #footer-social div{
+            border: 2px solid orange;
+            border-radius: 50px;
+            height: 50px;
+            width: 50px;
+            text-align: center;
+            font-size: 25px;
+            box-sizing: border-box;
+            padding: 8px;
+            margin-right: 15px;
+        }
+
+        #footer-social a{
+            text-decoration: none;
+            color: orange;
+        }
+
+        #footer-info{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        #footer-info div{
+            color: white;
+        }
+
+        #footer-info #footer-about{
+            width: 300px;
+        }
+
+        #footer-about button{
+            border: 1px solid orange;
+            color: #81c408;
+            background-color: rgba(47, 63, 47, 0.862);
+            height: 50px;
+            width: 150px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 20px;
+        }
+
+        #footer-about button:hover{
+            color: white;
+            background-color: #f39d1c;
+        }
+
+        #footer-bottom{
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin: 25px 80px 15px 80px;
+            color: white;
+            font-size: 20px;
+        }
+
+        #footer-bottom a{
+            color: #81c408;
+            text-decoration: underline white;
+        }
+
+        #footer-bottom a:hover{
+            color: #82c4087a;
+        }
+        .product-desc {
+            text-align: center;
+            font-family: 'raleway', sans-serif;
+            font-weight: lighter;
+        }
+
+        .product-title {
+            font-size: 30px;
+            color: rgb(72, 72, 72);
+            margin-top: 20px;
+            margin-bottom: 0px;
+        }
+
+        .product-details {
+            font-size: 18px;
+            color: grey;
+            margin-top: 10px;
+            padding: 0px 20px;
+        }
+
+        .product-footer {
+            display: flex;
+            justify-content: space-between;
+            padding: 0px 20px;
+            align-items: center;
+        }
+
+        .product-footer h5 {
+            color: rgb(0, 0, 0);
+            font-size: 20px;
+            font-family: 'Raleway', sans-serif;
+            font-weight: lighter;
+        }
+
+        .product-footer button {
+            color: #73cb16;
+            background-color: white;
+            border: 1px solid #f39d1c;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 16px;
+            transition: all 0.4s;
+        }
+
+        .product-footer button:hover {
+            color: white;
+            background-color: #f39d1c;
+        }
+
+        /* Promo cards */
+        #promo-cards {
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            border-radius: 20px;
+        }
+
+        #promo-apple,
+        #promo-strawberry,
+        #promo-broccoli {
+            position: absolute;
+            width: 250px;
+            margin-left: 80px;
+            height: 120px;
+            margin-top: -60px;
+            border-radius: 10px;
+        }
+
+        #promo-apple {
+            background-color: #73cb16;
+        }
+
+        #promo-apple h6,
+        #promo-strawberry h6,
+        #promo-broccoli h6 {
+            font-family: 'Raleway', sans-serif;
+            font-size: 20px;
+            margin-top: 15px;
+        }
+
+        #promo-apple p {
+            margin-top: -30px;
+            font-size: 30px;
+            font-family: 'Raleway', sans-serif;
+            color: rgb(59, 59, 59);
+        }
+
+        #promo-apple-style {
+            background-color: #f39d1c;
+            height: 130px;
+            width: 400px;
+            margin-top: 20px;
+            border-radius: 0 0 20px 20px;
+        }
+
+        .promo-apple-container {
+            text-align: center;
+            border: 1px solid #f39d1c;
+            border-radius: 20px;
+        }
+
+        .promo-apple-img img {
+            width: 340px;
+            height: 380px;
+            object-fit: cover;
+        }
+
+        #promo-strawberry {
+            background-color: white;
+        }
+
+        #promo-strawberry p {
+            margin-top: -30px;
+            font-size: 25px;
+            font-family: 'Raleway', sans-serif;
+            color: rgb(59, 59, 59);
+        }
+
+        #promo-strawberry-style {
+            background-color: rgb(76, 75, 75);
+            height: 130px;
+            width: 400px;
+            border-radius: 0 0 20px 20px;
+        }
+
+        .promo-strawberry-img img {
+            width: 340px;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .promo-strawberry-container {
+            text-align: center;
+            border: 1px solid rgb(76, 75, 75);
+            border-radius: 20px;
+        }
+
+        #promo-broccoli {
+            background-color: #f39d1c;
+        }
+
+        #promo-broccoli p {
+            margin-top: -30px;
+            font-size: 30px;
+            font-family: 'Raleway', sans-serif;
+            color: rgb(59, 59, 59);
+        }
+
+        #promo-broccoli-style {
+            background-color: #73cb16;
+            height: 130px;
+            width: 400px;
+            margin-top: 20px;
+            border-radius: 0 0 20px 20px;
+        }
+
+        .promo-broccoli-img img {
+            width: 340px;
+            height: 380px;
+            object-fit: cover;
+        }
+
+        .promo-broccoli-container {
+            text-align: center;
+            border: 1px solid #73cb16;
+            border-radius: 20px;
+        }
+
+        /* Scrolling list */
+        #scroll-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .scroll-card {
+            width: 350px;
+            height: 500px;
+            border: 1px solid #73cb16;
+            border-radius: 20px;
+            text-align: left;
+        }
+
+        .scroll-card img {
+            width: 348px;
+            border-radius: 20px;
+        }
+
+        .scroll-product-desc {
+            text-align: left;
+            font-family: 'raleway', sans-serif;
+            font-weight: lighter;
+        }
+
+        .scroll-product-desc .product-title {
+            padding-left: 20px;
+        }
+
+        .scroll-product-tag {
+            background-color: #73cb16;
+            position: absolute;
+            font-size: 20px;
+            padding: 4px;
+            color: white;
+            border-radius: 5px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-left: 240px;
+            margin-top: -230px;
+        }
+
+        /* Showcase */
+        #showcase {
+            background-color: #f39d1c;
+            display: flex;
+            margin-top: 100px;
+            height: 500px;
+            padding: 100px;
+            gap: 80px;
+        }
+
+        #showcase-title {
+            color: white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 80px;
+            margin: 0px;
+        }
+
+        #showcase-subtitle {
+            color: rgb(32, 32, 32);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-weight: lighter;
+            font-size: 80px;
+            margin: 0px;
+        }
+
+        #showcase-desc {
+            color: rgb(32, 32, 32);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-weight: lighter;
+            font-size: 20px;
+        }
+
+        #showcase-left {
+            padding-top: 70px;
+        }
+
+        #buy-button {
+            height: 60px;
+            width: 130px;
+            color: black;
+            border: 1px solid rgb(255, 255, 255);
+            border-radius: 30px;
+            background-color: #f39d1c;
+        }
+
+        #showcase-price {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            background-color: white;
+            color: rgb(63, 63, 63);
+            width: 160px;
+            height: 160px;
+            border-radius: 150px;
+            position: relative;
+            bottom: 600px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        #showcase-price #price-quantity {
+            font-size: 140px;
+            margin-left: 20px;
+            margin-top: 0px;
+        }
+
+        #showcase-price #price-value {
+            font-size: 40px;
+            margin-left: -10px;
+        }
+
+        #showcase-price #price-unit {
+            font-size: 30px;
+            margin-top: -160px;
+            margin-left: 90px;
+        }
+
+        /* Bestsellers */
+        #best-section {
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        #best-section h1 {
+            font-size: 60px;
+            color: rgb(67, 64, 64);
+            margin-bottom: -3px;
+        }
+
+        #best-section p {
+            color: grey;
+            font-size: 20px;
+            margin-bottom: 80px;
+        }
+
+        /* Best items (flex-only layout: 3-per-row) */
+        #latin-section {
+            margin: 50px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: space-between;
+            align-items: stretch;
+        }
+
+        .best-item {
+            flex: 0 1 calc(33.333% - 20px);
+            box-sizing: border-box;
+            padding: 20px;
+            border-radius: 20px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: rgb(226, 225, 225);
+            min-height: 250px;
+        }
+
+        .best-item img {
+            border: none;
+            border-radius: 50%;
+            width: 160px;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .product-sell {
+            color: rgb(83, 82, 82);
+        }
+
+        .best-item button {
+            border: 1px solid orange;
+            border-radius: 50px;
+            height: 60px;
+            width: 200px;
+            font-size: 20px;
+            color: #81c408;
+            background-color: rgb(226, 225, 225);
+            margin: 20px 0px 10px -2px;
+        }
+
+        .best-item button:hover {
+            color: white;
+            background-color: orange;
+            cursor: pointer;
+        }
+
+        .best-item h2:hover {
+            color: #81c408;
+            cursor: pointer;
+        }
+
+        /* Slides */
+        #sos {
+            margin-left: 50px;
+            margin-right: 50px;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .slide img {
+            width: 300px;
+            height: 200px;
+            border: none;
+            border-radius: 20px;
+        }
+
+        .slide {
+            text-align: center;
+            color: rgb(83, 82, 82);
+            margin-right: 10px;
+        }
+
+        .slide button:hover {
+            color: white;
+            background-color: orange;
+            cursor: pointer;
+        }
+
+        .slide h2:hover {
+            color: #81c408;
+            cursor: pointer;
+        }
+
+        .slide button {
+            border: 1px solid orange;
+            border-radius: 50px;
+            height: 60px;
+            width: 200px;
+            font-size: 20px;
+            color: #81c408;
+            background-color: white;
+            margin-top: 10px;
+        }
+
+        /* Stats panel */
+        #stats-panel {
+            margin: 200px 50px 100px 50px;
+            padding: 20px 40px;
+            background-color: rgb(222, 222, 222);
+            border: none;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+        }
+
+        .stat-card {
+            border: none;
+            border-radius: 20px;
+            font-size: 50px;
+            text-align: center;
+            height: 350px;
+            width: 300px;
+            background-color: white;
+            margin: 5px;
+        }
+
+        .stat-card i {
+            margin-top: 50px;
+            color: #f39d1c;
+            font-size: 90px;
+        }
+
+        .stat-card h4 {
+            font-family: 'raleway', sans-serif;
+            font-size: 40px;
+            color: #81c408;
+        }
+
+        .stat-card h6 {
+            color: rgb(107, 107, 107);
+            margin-top: -40px;
+        }
+
+        /* Testimonials */
+        #testimonial-section {
+            text-align: center;
+            font-family: 'raleway', sans-serif;
+        }
+
+        #testimonial-section h1 {
+            font-size: 40px;
+            color: rgb(80, 76, 76);
+        }
+
+        #testimonials {
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            margin: 50px;
+        }
+
+        .testimonial {
+            border: none;
+            border-radius: 10px;
+            min-height: 200px;
+            width: 600px;
+            background-color: rgb(244, 242, 242);
+            font-family: 'raleway', sans-serif;
+            padding: 24px;
+            box-sizing: border-box;
+        }
+
+        .testimonial span,
+        .testimonial p {
+            color: rgb(113, 112, 112);
+            font-family: 'raleway', sans-serif;
+        }
+
+        #testimonial-profile {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        #testimonial-profile img {
+            border: none;
+            border-radius: 15px;
+            margin: 10px 5px 10px 0px;
+        }
+
+        #testimonial-content {
+            margin: -10px 5px 10px 20px;
+        }
+
+        /* Footer */
+        #footer-top {
+            padding: 24px;
+            background-color: rgba(17, 21, 17, 0.862);
+        }
+
+        #footer-sub {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            font-family: 'ralewat', sans-serif;
+            margin: 50px;
+            margin-bottom: 0px;
+        }
+
+        #footer-sub input {
+            height: 49px;
+            width: 450px;
+            border: none;
+            border-radius: 50px;
+        }
+
+        #footer-sub button {
+            border: none;
+            border-radius: 50px;
+            background-color: #81c408;
+            height: 50px;
+            width: 150px;
+            color: white;
+            margin-left: -100px;
+            cursor: pointer;
+        }
+
+        #footer-sub a {
+            text-decoration: none;
+            color: orange;
+        }
+
+        #footer-sub button:hover {
+            background-color: orange;
+        }
+
+        #footer-sub #footer-subscribe {
+            padding: 30px;
+        }
+
+        #footer-sub #footer-social {
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            padding: 30px;
+        }
+
+        #footer-social div {
+            border: 2px solid orange;
+            border-radius: 50px;
+            height: 50px;
+            width: 50px;
+            text-align: center;
+            font-size: 25px;
+            box-sizing: border-box;
+            padding: 8px;
+            margin-right: 15px;
+        }
+
+        #footer-social a {
+            text-decoration: none;
+            color: orange;
+        }
+
+        #footer-info {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        #footer-info div {
+            color: white;
+        }
+
+        #footer-info #footer-about {
+            width: 300px;
+        }
+
+        #footer-about button {
+            border: 1px solid orange;
+            color: #81c408;
+            background-color: rgba(47, 63, 47, 0.862);
+            height: 50px;
+            width: 150px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 20px;
+        }
+
+        #footer-about button:hover {
+            color: white;
+            background-color: #f39d1c;
+        }
+
+        #footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin: 25px 80px 15px 80px;
+            color: white;
+            font-size: 20px;
+        }
+
+        #footer-bottom a {
+            color: #81c408;
+            text-decoration: underline white;
+        }
+
+        #footer-bottom a:hover {
+            color: #82c4087a;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="site-header">
+        <p> 
+            <i style="color: #f39d1c;" class="fa-solid fa-location-dot"></i> 123 Street, New York &nbsp;&nbsp;
+            <i style="color: #f39d1c;" class="fa-solid fa-envelope"></i> Email@Example.com
+        </p>
+        <p>Privacy Policy / Terms of Use / Sales and Refunds</p>
+    </div>
+    <div id="main-nav">
+        <div id="brand-name">
+            <h1>
+                Fruitables
+            </h1>
+        </div>
+        <div id="primary-nav">
+            <a href="">Home</a>
+            <a href="">Shop</a>
+            <a href="">Shop Detail</a>
+            <select>
+                <option value="">Pages</option>
+                <option value="">Cart</option>
+                <option value="">Checkout</option>
+                <option value="">Testimonial</option>
+                <option value="">404 Page</option>
+            </select>
+            <a href="">Contact</a>
+        </div>
+        <div id="utility-nav">
+            <a href=""> <i class="fa-solid fa-magnifying-glass"></i> </a>
+            <a href=""> <i class="fa-solid fa-bag-shopping"></i> </a>
+            <a href=""> <i class="fa-solid fa-user"></i> </a>
+        </div>
+    </div>
+    <div id="hero">
+        <div id="hero-text">
+            <h6>100% Organic Foods</h6>
+            <p>
+                Organic Veggies & Fruit Foods
+            </p>
+            <div id="hero-controls">
+                <input id="search-field" type="search" placeholder="Search">
+                <button id="search-submit">Submit now</button>
+            </div>
+        </div>
+        <div id="hero-image">
+            <div class="hero-nav">
+                <i class="fa-solid fa-angle-left"></i>
+            </div>
+            <div id="hero-badge">
+                <h3>
+                    Fruites
+                </h3> 
+            </div>  
+            <div class="hero-nav">
+                <i class="fa-solid fa-angle-right"></i>
+            </div>     
+        </div>
+    </div>
+
+    <div id="feature-cards">
+        <div class="feature-card">
+            <div class="card-icon">
+                <i class="fa-solid fa-car-side"></i>
+            </div>
+            <div class="card-triangle">
+                <i class="fa-solid fa-caret-down"></i>
+            </div>
+            <h5>Free Shipping</h5>
+            <h6>Free on orders over $300</h6>
+        </div>
+        <div class="feature-card">
+            <div class="card-icon">
+                <i class="fa-solid fa-user-shield"></i>
+            </div>
+            <div class="card-triangle">
+                <i class="fa-solid fa-caret-down"></i>
+            </div>
+            <h5>Secure Payment</h5>
+            <h6>100% Security payment</h6>
+        </div>
+        <div class="feature-card">
+            <div class="card-icon">
+                <i class="fa-solid fa-arrow-right-arrow-left"></i>
+            </div>
+            <div class="card-triangle">
+                <i class="fa-solid fa-caret-down"></i>
+            </div>
+            <h5>30 Day Return</h5>
+            <h6>30 day money guarantee</h6>
+        </div>
+        <div class="feature-card">
+            <div class="card-icon">
+                <i class="fa-solid fa-phone"></i>
+            </div>
+            <div class="card-triangle">
+                <i class="fa-solid fa-caret-down"></i>
+            </div>
+            <h5>24/7 Support</h5>
+            <h6>Support everytime fast</h6>
+        </div>
+    </div>
+
+    <div id="category-nav">
+        <div id="category-heading">
+            <p>Our Organic Products</p>
+        </div>
+        <div id="category-buttons">
+            <button>All procucts</button>
+            <button>Vegetables</button>
+            <button>Fruits</button>
+            <button>Bread</button>
+            <button>Meat</button>
+        </div>
+    </div>
+
+    <div id="products">
+        <div class="product">
+            <div class="product-media">
+                <img src="https://i2.pickpik.com/photos/308/451/603/grape-crop-wine-cluster-crop-preview.jpg" alt="">
+                <div>
+                    <h6 class="product-tag">Fruits</h6>
+                </div>
+            </div>
+            <div class="product-desc">
+                <p class="product-title">Grapes</p>
+                <p class="product-details">lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt</p>
+            </div>
+            <div class="product-footer">
+                <h5>$4.99 / KG</h5>
+                <button><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-media">
+                <img src="https://i2.pickpik.com/photos/308/451/603/grape-crop-wine-cluster-crop-preview.jpg" alt="">
+                <div>
+                    <h6 class="product-tag">Fruits</h6>
+                </div>
+            </div>
+            <div class="product-desc">
+                <p class="product-title">Grapes</p>
+                <p class="product-details">lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt</p>
+            </div>
+            <div class="product-footer">
+                <h5>$4.99 / KG</h5>
+                <button><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-media">
+                <img src="https://cdn.britannica.com/83/156583-050-4A1FABB5/Red-raspberries.jpg" alt="">
+                <div>
+                    <h6 class="product-tag">Fruits</h6>
+                </div>
+            </div>
+            <div class="product-desc">
+                <p class="product-title">Raspberries</p>
+                <p class="product-details">lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt</p>
+            </div>
+            <div class="product-footer">
+                <h5>$4.99 / KG</h5>
+                <button><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-media">
+                <img src="https://healthiersteps.com/wp-content/uploads/2022/05/apricots-cut.png" alt="">
+                <div>
+                    <h6 class="product-tag">Fruits</h6>
+                </div>
+            </div>
+            <div class="product-desc">
+                <p class="product-title">Apricots</p>
+                <p class="product-details">lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt</p>
+            </div>
+            <div class="product-footer">
+                <h5>$4.99 / KG</h5>
+                <button><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-media">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Bananas.jpg/250px-Bananas.jpg" alt="">
+                <div>
+                    <h6 class="product-tag">Fruits</h6>
+                </div>
+            </div>
+            <div class="product-desc">
+                <p class="product-title">Banana</p>
+                <p class="product-details">lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt</p>
+            </div>
+            <div class="product-footer">
+                <h5>$4.99 / KG</h5>
+                <button><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-media">
+                <img src="https://cdn.britannica.com/24/174524-050-A851D3F2/Oranges.jpg" alt="">
+                <div>
+                    <h6 class="product-tag">Fruits</h6>
+                </div>
+            </div>
+            <div class="product-desc">
+                <p class="product-title">Oranges</p>
+                <p class="product-details">lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt</p>
+            </div>
+            <div class="product-footer">
+                <h5>$4.99 / KG</h5>
+                <button><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-media">
+                <img src="https://cdn.britannica.com/83/156583-050-4A1FABB5/Red-raspberries.jpg" alt="">
+                <div>
+                    <h6 class="product-tag">Fruits</h6>
+                </div>
+            </div>
+            <div class="product-desc">
+                <p class="product-title">Raspberries</p>
+                <p class="product-details">lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt</p>
+            </div>
+            <div class="product-footer">
+                <h5>$4.99 / KG</h5>
+                <button><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-media">
+                <img src="https://i2.pickpik.com/photos/308/451/603/grape-crop-wine-cluster-crop-preview.jpg" alt="">
+                <div>
+                    <h6 class="product-tag">Fruits</h6>
+                </div>
+            </div>
+            <div class="product-desc">
+                <p class="product-title">Grapes</p>
+                <p class="product-details">lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt</p>
+            </div>
+            <div class="product-footer">
+                <h5>$4.99 / KG</h5>
+                <button><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="promo-cards">
+        <div class="promo-apple-container">
+            <div class="promo-apple-img">
+                <img src="https://cdn.pixabay.com/photo/2015/06/10/19/56/apples-805124_1280.jpg" alt="">
+                <div id="promo-apple">
+                    <h6>Fresh Apples</h6>
+                    <p>20% OFF</p>
+                </div>
+            </div>
+            <div id="promo-apple-style"></div>
+        </div>
+        <div class="promo-strawberry-container">
+            <div class="promo-strawberry-img">
+                <img src="https://cdn.mos.cms.futurecdn.net/4wwQNKxhra9z9oUaPfwkP3.jpg" alt="">
+                <div id="promo-strawberry">
+                    <h6>Strawberries</h6>
+                    <p>Free Delivery</p>
+                </div>
+            </div>
+            <div id="promo-strawberry-style"></div>
+        </div>
+        <div class="promo-broccoli-container">
+            <div class="promo-broccoli-img">
+                <img src="https://m.media-amazon.com/images/I/51n2TT55TkL._AC_UF1000,1000_QL80_.jpg" alt="">
+                <div id="promo-broccoli">
+                    <h6>Exotic Vegetable</h6>
+                    <p>Discount 30%</p>
+                </div>
+            </div>
+            <div id="promo-broccoli-style"></div>
+        </div>
+    </div>
+    <div id="section-heading-vegetables">
+        <p>Fresh Organic Vegetables</p>
+    </div>
+    <div id="scroll-list">
+        <div class="scroll-card">
+            <div class="product-media">
+                <img src="https://www.veggycation.com.au/siteassets/veggycationvegetable/capsicum-red.jpg" alt="" style="margin-left: 0px;">
+                <div>
+                    <h6 class="scroll-product-tag">Vegetables</h6>
+                </div>
+            </div>
+            <div class="scroll-product-desc">
+                <p class="product-title">Bell peppper</p>
+                <p class="product-details">lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt</p>
+            </div>
+            <div class="product-footer">
+                <h5>$4.99 / KG</h5>
+                <button><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+            </div>
+        </div>
+        <div class="scroll-card">
+            <div class="product-media">
+                <img src="https://www.veggipedia.nl/_next/image?url=https%3A%2F%2Fveggipedia-cms.production.taks.zooma.cloud%2Fassets%2FUploads%2FProducts%2FBanaan-fruit-veggipedia__FitMaxWzYwMCw2MDBd.png&w=3840&q=75" alt="">
+                <div>
+                    <h6 class="scroll-product-tag">Vegetables</h6>
+                </div>
+            </div>
+            <div class="scroll-product-desc">
+                <p class="product-title">Bananas</p>
+                <p class="product-details">lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt</p>
+            </div>
+            <div class="product-footer">
+                <h5>$4.99 / KG</h5>
+                <button><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+            </div>
+        </div>
+        <div class="scroll-card">
+            <div class="product-media">
+                <img src="https://www.veggycation.com.au/siteassets/veggycationvegetable/parsley-continental.jpg" alt="" style="margin-left: 0px;">
+                <div>
+                    <h6 class="scroll-product-tag">Vegetables</h6>
+                </div>
+            </div>
+            <div class="scroll-product-desc">
+                <p class="product-title">Parsley</p>
+                <p class="product-details">lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt</p>
+            </div>
+            <div class="product-footer">
+                <h5>$4.99 / KG</h5>
+                <button><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+            </div>
+        </div>
+        <div class="scroll-card">
+            <div class="product-media">
+                <img src="https://www.veggipedia.nl/_next/image?url=https%3A%2F%2Fveggipedia-cms.production.taks.zooma.cloud%2Fassets%2FUploads%2FProducts%2FAardappel-groenten-Veggipedia__FitMaxWzYwMCw2MDBd.png&w=3840&q=75" alt="">
+                <div>
+                    <h6 class="scroll-product-tag">Vegetables</h6>
+                </div>
+            </div>
+            <div class="scroll-product-desc">
+                <p class="product-title">Potatoes</p>
+                <p class="product-details">lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt</p>
+            </div>
+            <div class="product-footer">
+                <h5>$4.99 / KG</h5>
+                <button><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+            </div>
+        </div>
+    </div>
+   </div>
+    <div id="showcase">
+        <div id="showcase-left">
+            <h1 id="showcase-title">Fresh Exotic Fruits</h1>
+            <h3 id="showcase-subtitle">In our store</h3>
+            <p id="showcase-desc">The generated Lorem ipsum is therefore always free from repetition injected humour, or non-characteristic words etc</p>
+            <button id="buy-button">Buy</button>
+        </div>
+        <div id="big-poster2">
+            <img src="https://demo.htmlcodex.com/2824/Fruitables/img/baner-1.png" alt="">
+            <div id="showcase-price">
+                <h1 id="price-quantity">1</h1>
+                <h3 id="price-value">50$</h3>
+                <h6 id="price-unit">Kg</h6>
+            </div>
+        </div>
+    </div>
+    <div id="best-section">
+        <h1>Bestseller Products</h1>
+        <p>Latin Words, combined With a handful of model sentence structures,to generate Lorem<br> Ipsum Which reasonable.</p>
+    </div>
+    <div id="latin-section">
+        <div class="best-item">
+            <div><img src="https://demo.htmlcodex.com/2824/Fruitables/img/best-product-1.jpg"></div>
+            <div class="product-sell">
+                <h2>Organic Tomato</h2>
+                <span style="margin: 20px 0px 100px 0px;"><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color:grey" class="fa-solid fa-star"></i></span>
+                <br><b style="font-size:30px;margin-top:20px;">3.<span style="font-size: 20px;">12 </span>$</b><br>
+                <a href="#home"><button><i class="fa-solid fa-bag-shopping"></i>Add to cart</button></a>
+            </div>
+        </div>
+        <div class="best-item">
+            <div><img src="https://demo.htmlcodex.com/2824/Fruitables/img/best-product-2.jpg"></div>
+            <div class="product-sell">
+                <h2>Organic Tomato</h2>
+                <span style="margin: 20px 0px 100px 0px;"><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color:grey" class="fa-solid fa-star"></i></span>
+                <br><b style="font-size:30px;margin-top:20px;">3.<span style="font-size: 20px;">12 </span>$</b><br>
+                <a href="#home"><button><i class="fa-solid fa-bag-shopping"></i>Add to cart</button></a>
+            </div>
+        </div>
+        <div class="best-item">
+            <div><img src="https://demo.htmlcodex.com/2824/Fruitables/img/best-product-3.jpg"></div>
+            <div class="product-sell">
+                <h2>Organic Tomato</h2>
+                <span style="margin: 20px 0px 100px 0px;"><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color:grey" class="fa-solid fa-star"></i></span>
+                <br><b style="font-size:30px;margin-top:20px;">3.<span style="font-size: 20px;">12 </span>$</b><br>
+                <a href="#home"><button><i class="fa-solid fa-bag-shopping"></i>Add to cart</button></a>
+            </div>
+        </div>
+        <div class="best-item">
+            <div><img src="https://demo.htmlcodex.com/2824/Fruitables/img/best-product-4.jpg"></div>
+            <div class="product-sell">
+                <h2>Organic Tomato</h2>
+                <span style="margin: 20px 0px 100px 0px;"><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color:grey" class="fa-solid fa-star"></i></span>
+                <br><b style="font-size:30px;margin-top:20px;">3.<span style="font-size: 20px;">12 </span>$</b><br>
+                <a href="#home"><button><i class="fa-solid fa-bag-shopping"></i>Add to cart</button></a>
+            </div>
+        </div>
+        <div class="best-item">
+            <div><img src="https://demo.htmlcodex.com/2824/Fruitables/img/best-product-5.jpg"></div>
+            <div class="product-sell">
+                <h2>Organic Tomato</h2>
+                <span style="margin: 20px 0px 100px 0px;"><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color:grey" class="fa-solid fa-star"></i></span>
+                <br><b style="font-size:30px;margin-top:20px;">3.<span style="font-size: 20px;">12 </span>$</b><br>
+                <a href="#home"><button><i class="fa-solid fa-bag-shopping"></i>Add to cart</button></a>
+            </div>
+        </div>
+        <div class="best-item">
+            <div><img src="https://demo.htmlcodex.com/2824/Fruitables/img/best-product-6.jpg"></div>
+            <div class="product-sell">
+                <h2>Organic Tomato</h2>
+                <span style="margin: 20px 0px 100px 0px;"><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color:grey" class="fa-solid fa-star"></i></span>
+                <br><b style="font-size:30px;margin-top:20px;">3.<span style="font-size: 20px;">12 </span>$</b><br>
+                <a href="#home"><button><i class="fa-solid fa-bag-shopping"></i>Add to cart</button></a>
+            </div>
+        </div>
+    </div>
+    <div id="sos">
+        <div class="slide">
+            <img src="https://demo.htmlcodex.com/2824/Fruitables/img/best-product-1.jpg">
+            <h2>Organic Tomato</h2>
+                <span style="margin: 20px 0px 100px 0px;"><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color:grey" class="fa-solid fa-star"></i></span>
+                <br><b style="font-size:30px;margin-top:20px;">3.<span style="font-size: 20px;">12 </span>$</b><br>
+                <a href="#home"><button><i class="fa-solid fa-bag-shopping"></i>Add to cart</button></a>
+        </div>
+        <div class="slide">
+            <img src="https://demo.htmlcodex.com/2824/Fruitables/img/best-product-2.jpg">
+            <h2>Organic Tomato</h2>
+                <span style="margin: 20px 0px 100px 0px;"><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color:grey" class="fa-solid fa-star"></i></span>
+                <br><b style="font-size:30px;margin-top:20px;">3.<span style="font-size: 20px;">12 </span>$</b><br>
+                <a href="#home"><button><i class="fa-solid fa-bag-shopping"></i>Add to cart</button></a>
+        </div>
+        <div class="slide">
+            <img src="https://demo.htmlcodex.com/2824/Fruitables/img/best-product-3.jpg">
+            <h2>Organic Tomato</h2>
+                <span style="margin: 20px 0px 100px 0px;"><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color:grey" class="fa-solid fa-star"></i></span>
+                <br><b style="font-size:30px;margin-top:20px;">3.<span style="font-size: 20px;">12 </span>$</b><br>
+                <a href="#home"><button><i class="fa-solid fa-bag-shopping"></i>Add to cart</button></a>
+        </div>
+        <div class="slide">
+            <img src="https://demo.htmlcodex.com/2824/Fruitables/img/best-product-4.jpg">
+            <h2>Organic Tomato</h2>
+                <span style="margin: 20px 0px 100px 0px;"><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color:grey" class="fa-solid fa-star"></i></span>
+                <br><b style="font-size:30px;margin-top:20px;">3.<span style="font-size: 20px;">12 </span>$</b><br>
+                <a href="#home"><button><i class="fa-solid fa-bag-shopping"></i>Add to cart</button></a>
+        </div>
+    </div>
+    <div id="stats-panel">
+        <div class="stat-card">
+            <i class="fa-solid fa-users"></i></i>
+        <h4>SATIFIED CUSTOMERS</h4>
+        <h6>1963</h6>
+        </div>
+        <div class="stat-card">
+            <i class="fa-solid fa-users"></i></i>
+        <h4>SATIFIED CUSTOMERS</h4>
+        <h6>1963</h6>
+        </div>
+        <div class="stat-card">
+            <i class="fa-solid fa-users"></i></i>
+        <h4>SATIFIED CUSTOMERS</h4>
+        <h6>1963</h6>
+        </div>
+        <div class="stat-card">
+            <i class="fa-solid fa-users"></i></i>
+        <h4>SATIFIED CUSTOMERS</h4>
+        <h6>1963</h6>
+        </div>
+    </div>
+    <div id="testimonial-section" >
+        <h2 style="color:#81c408">Our Testimonial</h2>
+        <h1>Our Client Saying!</h1>
+    </div>
+    <div id="testimonials">
+        <div class="testimonial">
+            <p>Lorem Ipsum is simply dummy text of the printing ipsum has been the industry standard dummy text ever since the 1500s,</p>
+            <hr style="background-color: #f39d1c; height:1px;border:none;">
+            <div id="testimonial-profile">
+                <div>
+                    <img src="	https://demo.htmlcodex.com/2824/Fruitables/img/testimonial-1.jpg">
+                </div>
+                <div id="testimonial-content">
+                    <h1 style="color: rgb(77, 76, 76);margin-bottom:5px;">Client Name</h1>
+                    <span style="font-size:25px; margin-bottom:-4px;margin-right:280px;">Profession</span><i style="color:#f4aa3b;font-size:30px;" class="fa-solid fa-quote-right"></i>
+                    <p><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color:#81c408;" class="fa-solid fa-star"></i></p>
+                </div>
+            </div>
+        </div>
+        <div class="testimonial">
+            <p>Lorem Ipsum is simply dummy text of the printing ipsum has been the industry standard dummy text ever since the 1500s,</p>
+            <hr style="background-color: #f39d1c; height:1px;border:none;">
+            <div id="testimonial-profile">
+                <div>
+                    <img src="https://demo.htmlcodex.com/2824/Fruitables/img/testimonial-1.jpg">
+                </div>
+                <div id="testimonial-content">
+                    <h1 style="color: rgb(77, 76, 76);margin-bottom:5px;">Client Name</h1>
+                    <span style="font-size:25px; margin-bottom:-4px;margin-right:280px;">Profession</span><i style="color:#f4aa3b;font-size:30px;" class="fa-solid fa-quote-right"></i>
+                    <p><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color: #81c408;" class="fa-solid fa-star"></i><i style="color:#81c408;" class="fa-solid fa-star"></i></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="footer-top">
+        <div id="footer-sub">
+           <div>
+                <h1 style="color: #81c408;font-size:45px;margin-bottom:0px;cursor:pointer;"><a href="#home">Fruitables</a></h1>
+                <h3 style="color:orange;margin-top:0px;cursor:pointer;"><a href="#home">Fresh Products</a></h3>
+           </div> 
+           <div id="footer-subscribe">
+                <input type="Email" placeholder="    Your Email">
+                <a href="#home"><b><button >Subscribe Now</button></b></a>
+           </div> 
+           <div id="footer-social">
+            <div ><a href="#home"><i class="fa-brands fa-twitter"></i></a></div>
+            <div><a href="#home"><i class="fa-brands fa-facebook-f"></i></a></div>
+            <div><a href="#home"><i class="fa-brands fa-youtube"></i></a></div>
+            <div><a href="#home"><i class="fa-brands fa-linkedin-in"></i></a></div>
+           </div> 
+        </div>
+        <hr style="border: none;background-color:orange;height:1px;margin:0px 130px 10px 90px;">
+        
+        <div id="footer-info">
+            <div id="footer-about">
+                <h1>Why People Like us!</h1>
+                <p style="font-size:22px;">typesetting, remaining essentially unchanged.It was popularised in the 1960s with the like Aldus PageMaker including of Lorem Ipsum.</p>
+                <a href="#home"><b><button >Read More</button></b></a>
+            </div>
+            <div>
+                <h1>Shop Info</h1>
+                <p>About Us</p>
+                <p>Contact Us</p>
+                <p>Privacy Policy</p>
+                <p>Terms & Condition </p>
+                <p>Return Policy</p>
+                <p>FAQS & Help</p>
+            </div>
+            <div>
+                <h1>Account</h1>
+                <p>My Account</p>
+                <p>Shop details</p>
+                <p>Shopping cart</p>
+                <p>Wishlist</p>
+                <p>Order History</p>
+                <p>Internation Order</p>
+            </div>
+            <div>
+                <h1>Contact</h1>
+                <p>Address: 1429 Netus Rd, NY 48247</p>
+                <p>Email: Example@gmail.com</p>
+                <p>Phone: +0123 4567 8910</p>
+                <p>Payment Accepted</p>
+                <p><img src="https://demo.htmlcodex.com/2824/Fruitables/img/payment.png"></p>
+            </div>
+        </div>
+        <div id="footer-bottom">
+            <div>
+            <span><a href="#home " style="text-decoration:none; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;"><i style="color:white;" class="fas fa-copyright text-light me-2"></i>Your Site Name</a>, All right reserved.</span>
+            </div>
+            <div style="font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+                Designed By
+                <a href="https://htmlcodex.com" style="text-decoration: none;">HTML Codex</a>
+            </div>
+        
+        </div>
+    </div>
+</body>
+</html>
